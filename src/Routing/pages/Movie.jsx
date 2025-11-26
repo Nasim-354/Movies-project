@@ -53,7 +53,7 @@ const Movie = () => {
 
       <div className="parentDiv">
         {allMove.map((items, id) => {
-          const { Title, Year, Released, Language, Country, Poster } = items;
+          const { Title, Year, Released, Language, Country, Poster, imdbRating } = items;
           return (
             <section key={id}>
               <div className="imgDiv">
@@ -72,6 +72,7 @@ const Movie = () => {
                 <p>Language: {Language}</p>
                 <p>{Released}</p>
                 <p>{Year}</p>
+                <p className="ratting">⭐{imdbRating}</p>
               </div>
             </section>
           );

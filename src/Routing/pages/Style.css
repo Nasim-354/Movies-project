@@ -51,3 +51,8 @@ section:hover .paragraphDiv {
   background: rgba(0, 0, 0, 0.8);
   visibility: visible;
 }
+
+.paragraphDiv .ratting{
+  text-align: left;
+  font-weight: bold;
+}
